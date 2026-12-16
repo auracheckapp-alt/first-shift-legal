@@ -12,8 +12,8 @@
   <p class="note">The short version: there's no account, and your resumes are saved only on your phone. When you use an
   AI feature, your resume text (and any job posting or interview practice answer) is sent to our server and to
   Anthropic's Claude AI to make your results. Our server doesn't store it, and it isn't used to train AI. Spoken
-  practice answers are turned into text on your phone; audio is never uploaded. We never ask for your name, email or
-  phone number.</p>
+  practice answers are turned into text on your phone; audio is never uploaded. The resume builder asks for your name,
+  email and phone number so they can go on your resume; we don't use them to contact you.</p>
 
   <h2>Who we are</h2>
   <p>First Shift ("we", "us") is a resume app for people looking for entry-level jobs, operated by Austin Nieves.
@@ -39,8 +39,14 @@
   itself is never uploaded.</p>
 
   <h2>No accounts</h2>
-  <p>You don't sign up or log in. We don't ask for your name, email address or phone number. Your resume may contain
-  that kind of information; it stays on your phone except as described in the next section.</p>
+  <p>You don't sign up or log in, and we don't keep a list of users.</p>
+
+  <h2>Your name, email and phone number</h2>
+  <p>If you use the resume builder, it asks for your name, email, phone number and city so they can go at the top of
+  your resume. You can skip any of them. A resume you upload or paste may contain the same details. Your resume is
+  saved on your phone. When you use an AI feature, these details are sent as part of the text described in the next
+  section, only after you agree on the consent screen. <strong>Our server doesn't store them</strong>, and we don't use them to
+  contact you, for advertising or for usage stats.</p>
 
   <h2>When you use an AI feature</h2>
   <p>First Shift asks for your permission before any resume text leaves your phone. After you agree, each time you use
@@ -50,18 +56,18 @@
     <li>the text of the resume you picked (or, for the resume builder, the answers you typed),</li>
     <li>a job posting you paste or a job title you type, if the feature uses one,</li>
     <li>for interview feedback, the question and the text of your answer,</li>
-    <li>your anonymous device ID (see below),</li>
+    <li>your anonymous device ID (see below).</li>
   </ul>
-  <p><strong>Voice answers:</strong> if you answer interview questions out loud, your iPhone's on-device speech
-  recognition turns your voice into text on the phone. The audio is never recorded to a file or uploaded; only the
-  text is sent, as above. The app asks for microphone and speech recognition permission before the first time.</p>
-  <p>over an encrypted connection (HTTPS) to our server, which runs on Cloudflare. Our server passes the text to
+  <p>It goes over an encrypted connection (HTTPS) to our server, which runs on Cloudflare. Our server passes the text to
   Anthropic's Claude AI, checks the answer, and sends the result back to your phone. <strong>Our server does not store
-  your resume or job posting text, and does not write it to logs.</strong> It is held in memory only while your request
+  your resume, builder answers, practice answers or job posting text, and does not write them to logs.</strong> They are held in memory only while your request
   is being handled.</p>
   <p>Anthropic processes the text as our service provider to generate your result. Under Anthropic's commercial terms,
   this data is not used to train its AI models. Anthropic may keep it for a limited time to keep its service safe and
   prevent misuse, as described in <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>.</p>
+  <p><strong>Voice answers:</strong> if you answer interview questions out loud, your iPhone's on-device speech
+  recognition turns your voice into text on the phone. The audio is never recorded to a file or uploaded; only the
+  text is sent, as above. The app asks for microphone and speech recognition permission before the first time.</p>
   <p>You can turn off AI features at any time in <strong>Settings → AI &amp; privacy</strong>. After that, nothing more is
   sent until you agree again.</p>
 
@@ -113,8 +119,9 @@
   <h2>Ads</h2>
   <p>First Shift offers an optional reward video: free users can watch a short video ad, once a day, to unlock the fixes for one resume score. The video ads are served by Google AdMob. When an ad is
   requested, Google may collect your device's advertising identifier (only if you allow tracking), an approximate
-  location based on your IP address, basic device information and how you interact with the ad, and uses it to show,
-  measure and (if you allow tracking) personalize ads. Before the first ad, the app asks for permission through Apple's
+  location based on your IP address, other device identifiers, the ads you've seen, how you interact with ads and the
+  app, and crash, performance and diagnostic data. Google uses it to show and measure ads, for analytics and (if you
+  allow tracking) to personalize ads. Your resume, name, email and phone number are never sent to Google. Before the first ad, the app asks for permission through Apple's
   App Tracking Transparency prompt. If you choose "Ask App Not to Track", Google can't use your advertising identifier.
   You can change this anytime in Settings &gt; Privacy &amp; Security &gt; Tracking. Watching ads is never required to use
   the app. Google's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
@@ -130,7 +137,7 @@
   <p>In the app, go to <strong>Settings → Delete all my data</strong> to permanently delete your resumes, tailored
   versions, results, tracked jobs, paycheck numbers and settings from your phone, and to cancel any scheduled reminders.
   Deleting the app also removes them. The anonymous usage stats already sent can't be traced back to you, so we can't
-  find or delete one person's. Your anonymous usage records on our server (the device ID, feature and time) are kept to apply usage limits; to ask us to delete them, email
+  find or delete one person's. If you turned usage stats off, they stay off after you delete your data. Your anonymous usage records on our server (the device ID, feature and time) are kept to apply usage limits; to ask us to delete them, email
   <a href="mailto:auracheck.app@gmail.com">auracheck.app@gmail.com</a> with the approximate time you used the app.
   To ask RevenueCat to delete the anonymous purchase record, email us too.</p>
 

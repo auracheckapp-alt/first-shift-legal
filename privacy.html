@@ -7,7 +7,7 @@
 <body><main>
   <a class="brand" href="./">first shift<span>.</span></a>
   <h1>Privacy <mark>Policy</mark></h1>
-  <p class="meta">Effective December 22, 2026</p>
+  <p class="meta">Effective December 24, 2026</p>
 
   <p class="note">The short version: there's no account, and your resumes are saved only on your phone. When you use an
   AI feature, your resume text (and any job posting or interview practice answer) is sent to our server and to
@@ -25,6 +25,7 @@
   <ul>
     <li>Your saved resumes (the text you paste, or the text read from a PDF or Word file you upload) and the names you
       give them.</li>
+    <li>An unfinished resume in the resume builder (your answers so far), until you save it or delete your data.</li>
     <li>Tailored versions of your resumes and any edits you make to them.</li>
     <li>Your results: resume scores and score history, job matches, job fit checks and cover letters.</li>
     <li>Your interview practice: the questions, your answers and their feedback.</li>
@@ -83,6 +84,17 @@
   <p>Like any website or server, our host Cloudflare processes basic technical information such as your IP address to
   deliver requests, and keeps short request logs (for example times and error codes) to keep the service running.
   These logs never contain your resume or job posting text.</p>
+  <p>To prevent misuse, we limit how many requests one IP address can send:</p>
+  <ul>
+    <li><strong>Each minute:</strong> Cloudflare counts how many requests arrive from one IP address and turns away
+      requests over a limit. That count lasts about a minute and isn't stored in our database.</li>
+    <li><strong>Each day, for free users:</strong> our server counts AI requests per IP address per day. To do that,
+      our database stores a one-way scrambled (hashed) version of the address, which changes every day, with a count.
+      For newer IPv6 addresses, only the network part of the address is scrambled. Each entry is deleted within 2 days.
+      Paid users aren't counted.</li>
+  </ul>
+  <p>We never store your IP address itself in our database, and we don't use these counts to track you or for
+  advertising.</p>
 
   <h2>Anonymous usage stats</h2>
   <p>To learn which features help, the app sends anonymous usage counts to TelemetryDeck, our analytics provider. Each
@@ -143,7 +155,8 @@
   <p>In the app, go to <strong>Settings → Delete all my data</strong> to permanently delete your resumes, tailored
   versions, results, tracked jobs, paycheck numbers and settings from your phone, and to cancel any scheduled reminders.
   Deleting the app also removes them. The anonymous usage stats already sent can't be traced back to you, so we can't
-  find or delete one person's. If you turned usage stats off, they stay off after you delete your data. Your anonymous usage records on our server (the device ID, feature and time) are kept to apply usage limits; to ask us to delete them, email
+  find or delete one person's. Deleting your data also resets the random analytics ID, so stats sent afterwards aren't
+  connected to earlier ones. If you turned usage stats off, they stay off after you delete your data. Your anonymous usage records on our server (the device ID, feature and time) are kept to apply usage limits; to ask us to delete them, email
   <a href="mailto:auracheck.app@gmail.com">auracheck.app@gmail.com</a> with the approximate time you used the app.
   To ask RevenueCat to delete the anonymous purchase record, email us too.</p>
 

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://auracheckapp-alt.github.io/first-shift-legal/sitemap.xml
